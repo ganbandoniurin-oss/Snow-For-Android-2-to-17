@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ru.snegopad.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ru.snegopad.app'
+        minSdk 9
+        targetSdk 28
+        versionCode 2
+        versionName '1.1'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
